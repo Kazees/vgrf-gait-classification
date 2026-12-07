@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Se você usar este repositório, cite o artigo indicado em preferred-citation."
+type: software
+title: "vgrf-gait-classification"
+authors:
+  - given-names: "Breno Yuri Chaves"
+    name-particle: "da"
+    family-names: "Silva"
+repository-code: "https://github.com/Kazees/vgrf-gait-classification"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Análise automática de sinais brutos de marcha no diagnóstico de esclerose lateral amiotrófica"
+  authors:
+    - given-names: "Breno Yuri Chaves"
+      name-particle: "da"
+      family-names: "Silva"
+    - given-names: "Ana Luísa de Bastos"
+      family-names: "Chagas"
+    - given-names: "Solange"
+      name-particle: "da"
+      family-names: "Silva"
+    - given-names: "Marcos Lajovic"
+      family-names: "Carneiro"
+    - given-names: "Fabrizzio"
+      family-names: "Soares"
+    - given-names: "Juliana Paula"
+      family-names: "Felix"
+  journal: "Journal of Health Informatics"
+  year: 2026
+  doi: "10.59681/2175-4411.v18.iEspecial.2026.1862"
+  url: "https://jhi.sbis.org.br/jhi-sbis/article/view/1862"

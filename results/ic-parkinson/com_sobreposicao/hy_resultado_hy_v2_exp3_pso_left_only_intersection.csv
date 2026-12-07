@@ -1,0 +1,10 @@
+﻿Comparação;Serie_Temporal;Janelamento;Config_Detalhada;Estratégia;Modelo_ML;N_Features;Features;Acurácia;Precisão;Recall;F1-Score;N_amostras
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;RandomForest;4;PSO_sobre_Manual_4feats;0.2678;0.2186;0.1835;0.1948;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;SVM;4;PSO_sobre_Manual_4feats;0.2720;0.2312;0.2112;0.2110;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;KNN;4;PSO_sobre_Manual_4feats;0.2734;0.2142;0.1856;0.1957;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;MLP;4;PSO_sobre_Manual_4feats;0.2881;0.2367;0.2159;0.2180;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;SGD;4;PSO_sobre_Manual_4feats;0.2937;0.2818;0.3143;0.2652;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;DecisionTree;4;PSO_sobre_Manual_4feats;0.3035;0.2382;0.2150;0.2221;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;ExtraTree;4;PSO_sobre_Manual_4feats;0.2804;0.2255;0.1984;0.2060;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;XGBoost;4;PSO_sobre_Manual_4feats;0.3091;0.2447;0.2261;0.2299;1430
+CONTROL vs PD_LEVE vs PD_SEVERO;left_only;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_only;PSO+SMOTE;LightGBM;4;PSO_sobre_Manual_4feats;0.2972;0.2341;0.2121;0.2180;1430

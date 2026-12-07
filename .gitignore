@@ -1,0 +1,18 @@
+# Dados (baixar com scripts/download_data.py)
+data/
+ts/
+
+# Arquivos locais de assistente / contexto (não publicar)
+.claude/
+CLAUDE.md
+CONTEXT.md
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db

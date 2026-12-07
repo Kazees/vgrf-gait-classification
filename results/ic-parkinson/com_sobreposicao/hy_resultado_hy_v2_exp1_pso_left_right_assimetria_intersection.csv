@@ -1,0 +1,10 @@
+﻿Comparação;Serie_Temporal;Janelamento;Config_Detalhada;Estratégia;Modelo_ML;N_Features;Features;Acurácia;Precisão;Recall;F1-Score;N_amostras
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;RandomForest;13;PSO_sobre_Manual_13feats;0.3418;0.3093;0.3170;0.3095;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;SVM;13;PSO_sobre_Manual_13feats;0.4036;0.3739;0.3773;0.3616;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;KNN;13;PSO_sobre_Manual_13feats;0.4182;0.3998;0.4053;0.4007;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;MLP;13;PSO_sobre_Manual_13feats;0.3600;0.3295;0.3523;0.3334;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;SGD;13;PSO_sobre_Manual_13feats;0.3321;0.3314;0.3228;0.3247;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;DecisionTree;13;PSO_sobre_Manual_13feats;0.3442;0.2975;0.3135;0.3007;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;ExtraTree;13;PSO_sobre_Manual_13feats;0.3758;0.3536;0.3577;0.3523;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;XGBoost;13;PSO_sobre_Manual_13feats;0.3285;0.3013;0.3064;0.3001;825
+PD_LEVE vs PD_MODERADO vs PD_SEVERO;left_right_assimetria;COM_INTERSECÇÃO;Win=10s | Step=5s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;LightGBM;13;PSO_sobre_Manual_13feats;0.3915;0.3616;0.3665;0.3595;825

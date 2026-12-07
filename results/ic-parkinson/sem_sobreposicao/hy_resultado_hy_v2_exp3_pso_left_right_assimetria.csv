@@ -1,0 +1,10 @@
+﻿Comparação;Serie_Temporal;Janelamento;Config_Detalhada;Estratégia;Modelo_ML;N_Features;Features;Acurácia;Precisão;Recall;F1-Score;N_amostras
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;RandomForest;14;PSO_sobre_Manual_14feats;0.5055;0.3959;0.3752;0.3818;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;SVM;14;PSO_sobre_Manual_14feats;0.5343;0.4045;0.3948;0.3975;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;KNN;14;PSO_sobre_Manual_14feats;0.4382;0.3552;0.3495;0.3509;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;MLP;14;PSO_sobre_Manual_14feats;0.5632;0.4245;0.4122;0.4151;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;SGD;14;PSO_sobre_Manual_14feats;0.5522;0.4693;0.4779;0.4732;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;DecisionTree;14;PSO_sobre_Manual_14feats;0.4437;0.3241;0.3318;0.3223;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;ExtraTree;14;PSO_sobre_Manual_14feats;0.4849;0.3549;0.3445;0.3453;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;XGBoost;14;PSO_sobre_Manual_14feats;0.5247;0.4226;0.4177;0.4179;728
+CONTROL vs PD_LEVE vs PD_SEVERO;left_right_assimetria;SEM_INTERSECÇÃO;Win=10s | Step=10s | PSO sobre Manual | Serie=left_right_assimetria;PSO+SMOTE;LightGBM;14;PSO_sobre_Manual_14feats;0.5261;0.4253;0.4137;0.4159;728

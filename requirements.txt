@@ -1,0 +1,15 @@
+# Python 3.12.5
+numpy==2.1.0
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.6.1
+imbalanced-learn==0.14.0
+tsfresh==0.21.1
+wfdb==4.3.0
+xgboost==3.2.0
+lightgbm==4.6.0
+matplotlib==3.10.8
+seaborn==0.13.2
+antropy==0.2.2
+PyWavelets==1.9.0
+plotly==6.3.0
